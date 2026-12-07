@@ -7,7 +7,7 @@
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/sukreet-biswas-6031b3361/"><img height="42" src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" /></a>
-<a href="mailto:sukreet018@gmail.com"><img height="42" src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=58a6ff" alt="Email" /></a>
+<a href="mailto:sukreetbiswas@gmail.com"><img height="42" src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=58a6ff" alt="Email" /></a>
 <a href="https://github.com/Sukreet018?tab=repositories"><img height="42" src="https://img.shields.io/badge/Repositories-0d1117?style=for-the-badge&logo=github&logoColor=58a6ff" alt="Repositories" /></a>
 <a href="https://leetcode.com/u/ckZeMutkDL/"><img height="42" src="https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=58a6ff" alt="LeetCode" /></a>
 <a href="https://x.com/sukreet7"><img height="42" src="https://img.shields.io/badge/X-0d1117?style=for-the-badge&logo=x&logoColor=58a6ff" alt="X" /></a>
